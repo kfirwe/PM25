@@ -1,0 +1,6 @@
+# files in the test folder taht are end with .java
+
+test/*.class
+*.pdf
+*.doc
+*.docx
